@@ -8,6 +8,7 @@ This project clones the repo, filters & selects relevant files, builds code “c
 ## Table of Contents
 
 - [Features](#features)
+- [Demo](#demo)
 - [How it works](#how-it-works)
 - [Architecture](#architecture)
   - [High-level architecture diagram](#high-level-architecture-diagram)
@@ -50,6 +51,11 @@ This project clones the repo, filters & selects relevant files, builds code “c
 
 ---
 
+## Demo
+
+- [Video link](https://github.com/IamBirender/NewReadmeGenerator/blob/main/DemoReadmeGenerator.mp4)
+
+---
 ## How it works
 
 At a high level:
